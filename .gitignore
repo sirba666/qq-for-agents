@@ -1,0 +1,10 @@
+friends/
+groups/
+*.jsonl
+*.log
+.env
+*token*
+*secret*
+*.key
+*.pem
+config.local.*

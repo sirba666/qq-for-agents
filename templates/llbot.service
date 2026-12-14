@@ -1,0 +1,12 @@
+[Unit]
+Description=LLBot QQ account
+After=network.target
+[Service]
+User=qqbot
+Group=qqbot
+WorkingDirectory=/opt/qqbot
+ExecStart=/opt/qqbot/LuckyLillia.sh --headless --plugin @luckylillia-dev/plugin-nt-protocol --plugin @luckylillia-dev/plugin-onebot11 --plugin-config @luckylillia-dev/plugin-nt-protocol:autoLoginUin=<YOUR_QQ>
+Restart=on-failure
+RestartSec=10
+[Install]
+WantedBy=multi-user.target
